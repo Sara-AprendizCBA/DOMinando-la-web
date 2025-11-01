@@ -1,0 +1,78 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Vinyl&display=swap');
+
+:root {
+  --color-1: #561C24;
+  --color-2: #6D2932;
+  --color-3: #C7B7A3;
+  --color-4: #E8D8C4;
+}
+
+/* Paleta */
+.bg-primary-custom {
+  background-color: var(--color-1) !important;
+}
+
+.bg-secondary-custom {
+  background-color: var(--color-2) !important;
+}
+
+.text-primary-custom {
+  color: var(--color-1) !important;
+font-family: "Rubik Vinyl", system-ui;
+}
+.text-secondary-custom {
+  color: var(--color-2) !important;
+  
+}
+
+.btn-primary-custom {
+  background-color: var(--color-1);
+  border: none;
+  color: var(--color-4);
+}
+
+.btn-primary-custom:hover {
+  background-color: var(--color-2);
+}
+
+/* Tarjetas */
+.card {
+  border: none;
+  background-color: var(--color-4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Accesibilidad: foco visible */
+:focus-visible {
+  outline: 3px solid var(--color-2);
+  outline-offset: 3px;
+}
+
+/* Animación entrada */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.4s ease-in;
+}

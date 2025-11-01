@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CraftQuest</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 🔹 HEADER -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary-custom shadow">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">🧶 CraftQuest</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a  ></li>
+            <li class="nav-item"><a class="nav-link" href="#">Categorías</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- 🔹 CONTENIDO PRINCIPAL -->
+  <main class="container my-5">
+    <section aria-labelledby="titulo-principal">
+      <h1 id="titulo-principal" class="text-center mb-4 fw-bold text-primary-custom">
+        Explora y crea tus manualidades favoritas
+      </h1>
+      <!-- Filtro de dificultad -->
+      <div class="text-center mb-4">
+        <label for="filtroDificultad" class="form-label fw-semibold">Filtrar por dificultad:</label>
+        <select id="filtroDificultad" class="form-select d-inline-block w-auto">
+          <option value="Todas">Todas</option>
+          <option value="Fácil">Fácil</option>
+          <option value="Media">Media</option>
+          <option value="Difícil">Difícil</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- Tarjetas renderizadas dinámicamente -->
+    <section id="galeria" aria-label="Listado de manualidades">
+      <div id="cardsContainer" class="row g-4"></div>
+    </section>
+
+    <!-- FORMULARIO -->
+    <section aria-labelledby="titulo-form" class="mt-5">
+      <h2 id="titulo-form" class="text-center text-secondary-custom mb-4">Agrega una nueva manualidad</h2>
+      <form id="manualidadForm" class="p-4 rounded bg-light shadow-sm" autocomplete="off">
+        <div class="row gy-3">
+          <div class="col-md-6">
+            <label for="nombre" class="form-label fw-semibold">Nombre</label>
+            <input type="text" id="nombre" class="form-control" placeholder="Ej: Porta lápices reciclado" required>
+          </div>
+          <div class="col-md-6">
+            <label for="dificultad" class="form-label fw-semibold">Dificultad</label>
+            <select id="dificultad" class="form-select">
+              <option value="Fácil">Fácil</option>
+              <option value="Media">Media</option>
+              <option value="Difícil">Difícil</option>
+            </select>
+          </div>
+          <div class="col-12">
+            <label for="materiales" class="form-label fw-semibold">Materiales</label>
+            <input type="text" id="materiales" class="form-control" placeholder="Ej: Cartón, pegamento, pintura" required>
+          </div>
+          <div class="col-12">
+            <label for="imagen" class="form-label fw-semibold">Imagen (URL)</label>
+            <input type="url" id="imagen" class="form-control" placeholder="https://ejemplo.com/manualidad.jpg">
+          </div>
+          <div class="col-12 text-center mt-3">
+            <button class="btn btn-primary-custom px-5" type="submit">Agregar</button>
+          </div>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- 🔹 FOOTER -->
+  <footer class="text-center py-3 mt-5 bg-secondary-custom text-light">
+    <small>© 2025 CraftQuest</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/dom.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
